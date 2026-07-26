@@ -1,0 +1,17 @@
+# Ignore virtual environments
+venv/
+*/venv/
+
+# Other common ignores for Python/Jupyter
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+ENV/
+.venv/
+*/.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints
